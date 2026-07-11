@@ -1,0 +1,24 @@
+{
+  "name": "locbrink",
+  "version": "1.0.0",
+  "description": "Sistema de gestão para locação de artigos para festas.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhgmb6w457-lgtm/loc-brink-gestao.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dhgmb6w457-lgtm/loc-brink-gestao/issues"
+  },
+  "homepage": "https://github.com/dhgmb6w457-lgtm/loc-brink-gestao#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
